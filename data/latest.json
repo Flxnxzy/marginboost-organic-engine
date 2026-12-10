@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "id": "c84a3dc45e17065b603130f8",
+    "source": "Google News ZA BPO outsourcing",
+    "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR1hubDJhbFowUy1JQW5ScVVEN1N1LU5WNXc2aml1RWNNamlrWFZYRDM3eVh1ZS1YcTg1NGNQSVNKd1d0OXNRUGhJQ19KQTJ5Unc3T1l3TXQzNVVLVnFtOGxxNk9IWHpZeEhDNGRCYlM5bHVsUmJwbXZhY19JNnlRc3ZrSEhLM2o0NDBJRVVqdXBaekl2MzMyMzdkSEFVWkRnZlRhYWc4X0RJUXJqV0VMbVRtbVdzNGR6T0sxOWl1SEJ0MWl2LUNFU1lGWFNMdmJNMGFTY29Caw?oc=5",
+    "score": 15,
+    "matches": [
+      "outsourcing",
+      "south africa",
+      "south african"
+    ],
+    "post": "Running outsourced client work? Track client revenue, fulfilment cost and margin before you scale. Built for South African BPO operators: https://marginboost.co.za?utm_source=bluesky&utm_medium=organic&utm_campaign=organic-engine",
+    "publishing": [
+      {
+        "publisher": "bluesky",
+        "ok": true,
+        "result": {
+          "uri": "at://did:plc:fem7iqbne4adhmix4d7vjwwk/app.bsky.feed.post/3n4dmweuu3k2y",
+          "cid": "bafyreiaqqupa4fhboup32tbwg6ghoq6scijocuiqvccfgoludf2gch6jji",
+          "commit": {
+            "cid": "bafyreieufgufnnxb6jtpypvbhp5ihir7bo7aljv6dvw4zlqpri45dwhcei",
+            "rev": "3n4dmweuw222y"
+          },
+          "validationStatus": "valid"
+        }
+      }
+    ]
+  }
+]
