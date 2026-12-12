@@ -1,8 +1,8 @@
 [
   {
-    "id": "dfe05945e91afe07514fe91e",
+    "id": "f867870fe98ce60c94220bee",
     "source": "Google News ZA BPO outsourcing",
-    "source_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbXc2YnI5cW9CWHVGczNqVXpsOHZfYVNyNXRuTHVLUFowczhYOVk3N0pVZnR6ckIyWTRlVVB0akhyOXJjVW1CaUNIZ2VYZTFmU2VBMnNYYW00OVpqTGpBZDFBTnF2SjdwSWVHMkZsWGhxM0RyRFJDREh2dlY0aXFQTnREU1NTZTR0Z1VkbnBFZVRUUERYeGVLYzdZc05OVjhiZkVnWlJydEk1ZGdNTTVSaEdTLUoyTndzVjVMWVRRcVBQa0dmMm1yOHRKRExTWDJhV0xxd2ZQM01UVE1Nd2RienFhM2JUZw?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcVdDanZFM0FKOGM3S3NjMVNpR000WUZZVVJua0R6NUxkUktXMWhPazByVkkyNHEtaEVBRDFzZDBSVVNwRExtVjRIWVI3SVFTMzdfamxuMWFDXzgwZnZxYjVNVUZ4WXZfX1pNRTV6TWc4VjZ3ckNXcEI5WGtEQTZFbkZ2a3FIWDQydVoyUWZJSmllXzNEc2xkMUNCN2ZqWFdXTTJwemhhRTd0azlaSFVuMDJZeDNNdw?oc=5",
     "score": 13,
     "matches": [
       "delivery",
@@ -15,11 +15,11 @@
         "publisher": "bluesky",
         "ok": true,
         "result": {
-          "uri": "at://did:plc:fem7iqbne4adhmix4d7vjwwk/app.bsky.feed.post/3n4f5rpykji2g",
-          "cid": "bafyreicfhflrkaz6uzv7lp2gnfgbrva6e2bf42z42rohfwjkt32xvbxfgq",
+          "uri": "at://did:plc:fem7iqbne4adhmix4d7vjwwk/app.bsky.feed.post/3n4h7n55jlw2g",
+          "cid": "bafyreid7px4a7alk4e7mr3yehkacp6i6q4jbo4wp5kdl2agtn7t3egh4cq",
           "commit": {
-            "cid": "bafyreiatkzt3ne2stapu337zheuaektkc6facdysi7b3lem6pshdwafldy",
-            "rev": "3n4f5rpyogi2g"
+            "cid": "bafyreihw5zyglbkyfjbvo4u6l7rvqsccwphqiqnasfktjedmdkgy4yrebe",
+            "rev": "3n4h7n55lkg2g"
           },
           "validationStatus": "valid"
         }
