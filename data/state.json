@@ -25,18 +25,9 @@
       "source_uri": "at://did:plc:tytgdn7jpdhldmihcy77c5pq/app.bsky.feed.post/3mwpbkflwac2j"
     }
   ],
-  "last_run": "2026-12-28T06:21:44.592841Z",
+  "last_run": "2026-12-28T18:58:57.182127Z",
   "liked": [],
   "published": [
-    {
-      "at": "2026-09-29T18:04:42.146216Z",
-      "id": "62b507ade2ed2e3ccf1a8102",
-      "publishers": [
-        "bluesky"
-      ],
-      "score": 11,
-      "source": "Google News ZA BPO outsourcing"
-    },
     {
       "at": "2026-10-05T05:36:08.301992Z",
       "id": "bfcb6e9d3ddc8803137c7970",
@@ -349,7 +340,6 @@
     "f0389ed76349a9a698da294e": "2026-12-17T20:33:08.872990Z",
     "f33358ac3b9cee411e2c4c4c": "2026-12-22T19:16:42.116624Z",
     "f3992ac419ba886ade404d19": "2026-11-26T00:18:32.844223Z",
-    "f46ff4e317fa980d1123c4f1": "2026-11-13T12:10:11.354779Z",
     "f727a1075176c7e3fb78364d": "2026-11-24T04:46:07.780224Z",
     "f8338da99cc1c73fc48a7781": "2026-11-23T20:11:42.863993Z",
     "f867870fe98ce60c94220bee": "2026-12-12T05:51:25.556975Z",
