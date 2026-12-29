@@ -14,18 +14,8 @@
       "source_uri": "at://did:plc:g5zaf4gbxugkm4jg7gok3tj2/app.bsky.feed.post/3mzjwigfuxq2f"
     }
   ],
-  "followed": [
-    {
-      "at": "2026-09-30T05:30:17.141278Z",
-      "author_did": "did:plc:tytgdn7jpdhldmihcy77c5pq",
-      "author_handle": "tecakshu.bsky.social",
-      "candidate_id": "13e06a01ab27f0b8de33652d",
-      "follow_uri": "at://did:plc:fem7iqbne4adhmix4d7vjwwk/app.bsky.graph.follow/3mwpmg4hct626",
-      "relevance_score": 20,
-      "source_uri": "at://did:plc:tytgdn7jpdhldmihcy77c5pq/app.bsky.feed.post/3mwpbkflwac2j"
-    }
-  ],
-  "last_run": "2026-12-29T02:56:04.365127Z",
+  "followed": [],
+  "last_run": "2026-12-29T12:28:38.717256Z",
   "liked": [],
   "published": [
     {
@@ -218,6 +208,7 @@
     "47ed411ba5ee6c3f63d01b63": "2026-11-23T20:11:42.863993Z",
     "4e41f7238b648749839a7fc5": "2026-11-26T00:18:32.844223Z",
     "4e69aa61343216b323e94ac1": "2026-12-29T02:56:04.365127Z",
+    "4e75f3b312137037c36bbf27": "2026-12-29T12:28:38.717256Z",
     "4ea35c6423245fa0061953d9": "2026-11-23T20:11:42.863993Z",
     "4ee41618450afed39cae5f54": "2026-12-20T14:31:02.610541Z",
     "507585d703684c57a3942084": "2026-12-16T03:42:39.647529Z",
@@ -315,7 +306,6 @@
     "cb46b9282c7a0f812cdbcb00": "2026-11-20T07:10:37.143322Z",
     "cc1dc349e581918a27758da8": "2026-11-20T16:56:24.326887Z",
     "ccc6c7c73e74d373b3de54ff": "2026-12-22T19:16:42.116624Z",
-    "ce072c6a6da00665e0889675": "2026-11-14T11:26:48.913929Z",
     "ce1d327250c5125d58c8cffd": "2026-12-18T14:59:26.388590Z",
     "ce2230518dbc091f1d76edea": "2026-11-15T15:38:53.099567Z",
     "d23133b57a666bf852afe102": "2026-12-19T05:06:02.601879Z",
